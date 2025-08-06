@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Simple</title>
+    <style>
+        :root {
+            --color-principal: #2c3e50;
+            --color-secundario: #f39c12;
+            --color-fondo: #f4f4f4;
+            --color-texto: #333;
+            --espaciado: 1rem;
+            --radio: 8px;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+        }
+
+        header {
+            background-color: var(--color-principal);
+            color: white;
+            padding: var(--espaciado);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .cart-button {
+            background-color: var(--color-secundario);
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: var(--radio);
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cart-button:hover {
+            background-color: #e67e22;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        article.product {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: var(--radio);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product h2 {
+            font-size: 1.2rem;
+            margin: 0 0 0.5rem;
+            color: var(--color-principal);
+        }
+
+        .product p.price {
+            font-size: 1rem;
+            font-weight: bold;
+            margin: 0 0 1rem;
+        }
+
+        .product button {
+            background-color: var(--color-secundario);
+            color: white;
+            border: none;
+            padding: 0.5rem;
+            border-radius: var(--radio);
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .product button:hover {
+            background-color: #e67e22;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Tienda Online</h1>
+        <button class="cart-button">🛒 Ver Carrito</button>
+    </header>
+
+    <main>
+        <section class="product-list">
+            <article class="product">
+                <h2>Producto 1</h2>
+                <p class="price">$10.00</p>
+                <button>Agregar al carrito</button>
+            </article>
+            <article class="product">
+                <h2>Producto 2</h2>
+                <p class="price">$15.00</p>
+                <button>Agregar al carrito</button>
+            </article>
+            <article class="product">
+                <h2>Producto 3</h2>
+                <p class="price">$20.00</p>
+                <button>Agregar al carrito</button>
+            </article>
+        </section>
+    </main>
+
+</body>
+
+</html>
